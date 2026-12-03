@@ -7,7 +7,7 @@
 // Write times as "m:ss", e.g. start:"1:05", end:"1:35" plays 1:05 -> 1:35 and then loops back to 1:05.
 // start:"0:00" = from the beginning, end:"" = until the song ends.
 const albums = [
-  { title:"Applause", artist:"Lady Gaga",   album:"ARTPOP",   year:2013, audio:"audio/Applause.mp3", cover:"linear-gradient(135deg,#ff4fa3,#7b2ff7)", artImage:"images/Applause.jpg", start:"0:00", end:"", lyrics:"Write a few lines of lyrics\nor a short description\nof the song here." },
+  { title:"Applause", artist:"Lady Gaga",   album:"ARTPOP",   year:2013, audio:"audio/Applause.mp3", cover:"linear-gradient(135deg,#ff4fa3,#7b2ff7)", artImage:"images/Applause.jpg", start:"0:39", end:"", lyrics:"Write a few lines of lyrics\nor a short description\nof the song here." },
   { title:"Cowboys And Angels", artist:"George Michael",   album:"Ladies & Gentlemen",   year:1998, audio:"audio/CowboysAndAngels.mp3", cover:"linear-gradient(135deg,#4de1ff,#2b5876)", artImage:"images/LadiesAndGentlemen.jpg", start:"0:00", end:"", lyrics:"Lyrics or description 2\nSecond line of rhythm and flow\nEchoes through the night." },
   { title:"Last Christmas", artist:"Wham!", album:"LAST CHRISTMAS", year:1984, audio:"audio/LastChristmas.mp3", cover:"linear-gradient(135deg,#f9d423,#ff4e50)", artImage:"images/LastChristmas.jpg", start:"0:00", end:"", lyrics:"Lyrics or description 3\nBright sunlight and golden beats." },
   { title:"One More Night", artist:"Maroon 5",  album:"Overexposed (Deluxe)",  year:2012, audio:"audio/OneMoreNight.mp3", cover:"linear-gradient(135deg,#43e97b,#0f3443)", artImage:"images/Overexposed.jpg", start:"0:00", end:"", lyrics:"Lyrics or description 4\nDeep synth waves and basslines." },
