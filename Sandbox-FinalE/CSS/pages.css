@@ -11,6 +11,10 @@
 .card iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:8px}
 figcaption{margin-top:.8rem}
 .event:hover{border-color:var(--pink)}
+.event h2{margin-bottom:.4rem}
+.event-links{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1rem}
+.btn{display:inline-block;padding:.6rem 1.2rem;border:1px solid var(--pink);border-radius:999px;color:var(--text);text-decoration:none;transition:background .2s}
+.btn:hover{background:var(--pink)}
 
 /* phone */
-@media(max-width:800px){.artist,.event{flex-direction:column;text-align:center}}
+@media(max-width:800px){.artist,.event{flex-direction:column;text-align:center}.event-links{justify-content:center}}
