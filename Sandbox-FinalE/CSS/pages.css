@@ -10,6 +10,7 @@
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.5rem}
 .card iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:8px}
 figcaption{margin-top:.8rem}
+figcaption a{color:var(--pink)}
 .event:hover{border-color:var(--pink)}
 .event h2{margin-bottom:.4rem}
 .event-links{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1rem}
