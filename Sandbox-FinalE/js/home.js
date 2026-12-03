@@ -1,4 +1,5 @@
 // Modular Album Configuration
+// 'artist' is shown at the very top of the page (the logo) while that song is picked.
 // 'artImage' is an image path relative to index.html (e.g. 'images/cover1.jpg').
 // Leave it "" to use the 'cover' gradient instead. Paths are case-sensitive on most web hosts.
 //
@@ -6,12 +7,12 @@
 // Write times as "m:ss", e.g. start:"1:05", end:"1:35" plays 1:05 -> 1:35 and then loops back to 1:05.
 // start:"0:00" = from the beginning, end:"" = until the song ends.
 const albums = [
-  { title:"Applause",   album:"ARTPOP",   year:2013, audio:"audio/Applause.mp3", cover:"linear-gradient(135deg,#ff4fa3,#7b2ff7)", artImage:"images/Applause.jpg", start:"0:00", end:"", lyrics:"Write a few lines of lyrics\nor a short description\nof the song here." },
-  { title:"Cowboys And Angels",   album:"Ladies & Gentlemen",   year:1998, audio:"audio/CowboysAndAngels.mp3", cover:"linear-gradient(135deg,#4de1ff,#2b5876)", artImage:"images/LadiesAndGentlemen.jpg", start:"0:00", end:"", lyrics:"Lyrics or description 2\nSecond line of rhythm and flow\nEchoes through the night." },
-  { title:"Last Christmas", album:"LAST CHRISTMAS", year:1984, audio:"audio/LastChristmas.mp3", cover:"linear-gradient(135deg,#f9d423,#ff4e50)", artImage:"images/LastChristmas.jpg", start:"0:00", end:"", lyrics:"Lyrics or description 3\nBright sunlight and golden beats." },
-  { title:"One More Night",  album:"Overexposed (Deluxe)",  year:2012, audio:"audio/OneMoreNight.mp3", cover:"linear-gradient(135deg,#43e97b,#0f3443)", artImage:"images/Overexposed.jpg", start:"0:00", end:"", lyrics:"Lyrics or description 4\nDeep synth waves and basslines." },
-  { title:"Stereo Love",  album:"Stereo Love",  year:2009, audio:"audio/StereoLove.mp3", cover:"linear-gradient(135deg,#fa709a,#fee140)", artImage:"images/StereoLove.webp", start:"0:00", end:"", lyrics:"Lyrics or description 5\nWarm sunset melodies." },
-  { title:"The Lady in My Life",   album:"Thriller",   year:1982, audio:"audio/TheLadyinMyLife.mp3", cover:"linear-gradient(135deg,#c471ed,#f64f59)", artImage:"images/Michael.webp", start:"0:00", end:"", lyrics:"Lyrics or description 6\nElectric neon dreams and velvet skies\nUnder midnight stars." },
+  { title:"Applause", artist:"Lady Gaga",   album:"ARTPOP",   year:2013, audio:"audio/Applause.mp3", cover:"linear-gradient(135deg,#ff4fa3,#7b2ff7)", artImage:"images/Applause.jpg", start:"0:00", end:"", lyrics:"Write a few lines of lyrics\nor a short description\nof the song here." },
+  { title:"Cowboys And Angels", artist:"George Michael",   album:"Ladies & Gentlemen",   year:1998, audio:"audio/CowboysAndAngels.mp3", cover:"linear-gradient(135deg,#4de1ff,#2b5876)", artImage:"images/LadiesAndGentlemen.jpg", start:"0:00", end:"", lyrics:"Lyrics or description 2\nSecond line of rhythm and flow\nEchoes through the night." },
+  { title:"Last Christmas", artist:"Wham!", album:"LAST CHRISTMAS", year:1984, audio:"audio/LastChristmas.mp3", cover:"linear-gradient(135deg,#f9d423,#ff4e50)", artImage:"images/LastChristmas.jpg", start:"0:00", end:"", lyrics:"Lyrics or description 3\nBright sunlight and golden beats." },
+  { title:"One More Night", artist:"Maroon 5",  album:"Overexposed (Deluxe)",  year:2012, audio:"audio/OneMoreNight.mp3", cover:"linear-gradient(135deg,#43e97b,#0f3443)", artImage:"images/Overexposed.jpg", start:"0:00", end:"", lyrics:"Lyrics or description 4\nDeep synth waves and basslines." },
+  { title:"Stereo Love", artist:"Edward Maya & Vika Jigulina",  album:"Stereo Love",  year:2009, audio:"audio/StereoLove.mp3", cover:"linear-gradient(135deg,#fa709a,#fee140)", artImage:"images/StereoLove.webp", start:"0:00", end:"", lyrics:"Lyrics or description 5\nWarm sunset melodies." },
+  { title:"The Lady in My Life", artist:"Michael Jackson",   album:"Thriller",   year:1982, audio:"audio/TheLadyinMyLife.mp3", cover:"linear-gradient(135deg,#c471ed,#f64f59)", artImage:"images/Michael.webp", start:"0:00", end:"", lyrics:"Lyrics or description 6\nElectric neon dreams and velvet skies\nUnder midnight stars." },
 ];
 
 const cd = document.getElementById('cd');
@@ -20,6 +21,7 @@ const tabs = document.getElementById('tabs');
 const eq = document.getElementById('eq');
 const audio = document.getElementById('audio');
 const infoContent = document.getElementById('info-content');
+const artistLogo = document.querySelector('.nav .logo'); // top-left name, shows the artist of the current song
 
 // Opened straight from disk (address starts with file:///, e.g. double-clicking index.html)?
 // Then browsers refuse the MP3 when crossorigin is set, and won't let the equalizer read
@@ -391,6 +393,8 @@ function showAlbum(i, autoPlay = false) {
     applyArtwork(a);
 
     document.getElementById('title').textContent = a.title;
+    if (artistLogo) artistLogo.textContent = a.artist || 'ARTIST NAME';
+    document.title = 'Home | ' + (a.artist || 'Artist Name');
     document.getElementById('album').textContent = a.album;
     document.getElementById('year').textContent = a.year;
     document.getElementById('lyrics').textContent = a.lyrics;
