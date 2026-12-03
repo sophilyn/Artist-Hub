@@ -12,7 +12,7 @@ const albums = [
   { title:"Last Christmas", artist:"Wham!", album:"LAST CHRISTMAS", year:1984, audio:"audio/LastChristmas.mp3", cover:"linear-gradient(135deg,#f9d423,#ff4e50)", artImage:"images/LastChristmas.jpg", start:"0:00", end:"", lyrics:"Lyrics or description 3\nBright sunlight and golden beats." },
   { title:"One More Night", artist:"Maroon 5",  album:"Overexposed (Deluxe)",  year:2012, audio:"audio/OneMoreNight.mp3", cover:"linear-gradient(135deg,#43e97b,#0f3443)", artImage:"images/Overexposed.jpg", start:"0:00", end:"", lyrics:"Lyrics or description 4\nDeep synth waves and basslines." },
   { title:"Stereo Love", artist:"Edward Maya & Vika Jigulina",  album:"Stereo Love",  year:2009, audio:"audio/StereoLove.mp3", cover:"linear-gradient(135deg,#fa709a,#fee140)", artImage:"images/StereoLove.webp", start:"0:00", end:"", lyrics:"Lyrics or description 5\nWarm sunset melodies." },
-  { title:"The Lady in My Life", artist:"Michael Jackson",   album:"Thriller",   year:1982, audio:"audio/TheLadyinMyLife.mp3", cover:"linear-gradient(135deg,#c471ed,#f64f59)", artImage:"images/Michael.webp", start:"0:00", end:"", lyrics:"Lyrics or description 6\nElectric neon dreams and velvet skies\nUnder midnight stars." },
+  { title:"The Lady in My Life", artist:"Michael Jackson",   album:"Thriller",   year:1982, audio:"audio/TheLadyinMyLife.mp3", cover:"linear-gradient(135deg,#c471ed,#f64f59)", artImage:"images/Michael.webp", start:"0:32", end:"", lyrics:"Lyrics or description 6\nElectric neon dreams and velvet skies\nUnder midnight stars." },
 ];
 
 const cd = document.getElementById('cd');
